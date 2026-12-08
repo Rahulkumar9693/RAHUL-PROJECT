@@ -1,0 +1,38 @@
+.container{
+    display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(150px , 1fr));
+    gap: 10px; border: 100px;
+    border-radius: 2px solid black;
+   
+
+}
+.box {
+    padding: 30px;
+    
+    text-align: center;border: 2px solid black;
+    align-items: center;
+}
+.box1{
+   padding: 30px;margin: 20px;text-align: center;border: 2px solid black;
+    align-items: center; border-radius: 2px; background-color: aqua;
+}
+.box2{
+    background-color: rgb(62, 33, 176); padding: 30px;margin: 20px;text-align: center;border: 2px solid black;
+    align-items: center;border-radius: 2px;
+}
+.box3{
+    background-color: rgb(201, 14, 173); padding: 30px; margin: 20px;text-align: center;border: 2px solid black;
+    align-items: center; border-radius: 2px;
+}
+.box4{
+    background-color: rgb(28, 91, 58); padding: 30px; margin: 20px;text-align: center;border: 2px solid black;
+    align-items: center;border-radius: 2px;
+}
+.box5{
+    background-color: rgba(106, 56, 43, 0.61); padding: 30px; margin: 20px;text-align: center;border: 2px solid black;
+    align-items: center;border-radius: 2px;
+}
+.box6{
+    background-color: rgb(180, 25, 111); padding: 30px; margin: 20px;text-align: center;border: 2px solid black;
+    align-items: center;border-radius: 2px;
+}
