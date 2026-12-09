@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px ;
+}
+.logo{
+    color:white;
+}
+.nav-link{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+button:hover{
+    background-color:rgb(241, 153, 65);
+
+}
+nav-link a{
+    color:white;
+    text-decoration:none;
+    font-size: 18px;
+}
+.nav-link a :hover{
+    color:purple;
+    }
+    h1{
+        text-align:center;
+        margin-top: 20px;
+            }
+           @media screen and (max-width: 768px){
+            .navbar{
+                flex-direction: column;
+            }
+            .nav-link{
+                flex-direction: column;
+                gap: 10px;
+            }
